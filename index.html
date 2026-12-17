@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMW USA | The Road Home Sales Event</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+ <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <section class="hero-wrapper">
+    <!-- Top & Left Dark Vignette Overlay for Text Contrast -->
+    <div class="hero-overlay"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- Left Section: Logo + Nav Links -->
+        <div class="nav-left">
+          <a href="#" class="brand-logo" aria-label="BMW Home">
+            <!-- Replace with your local BMW logo path -->
+            <img src="static/logo.svg" alt="BMW Logo" />
+          </a>
+
+          <nav class="nav-links" aria-label="Primary Navigation">
+            <a href="#" class="nav-item has-dropdown">
+              <span>Models</span>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <a href="#" class="nav-item">
+              <span>Build Your Own</span>
+            </a>
+            <a href="#" class="nav-item has-dropdown">
+              <span>Shopping</span>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <a href="#" class="nav-item has-dropdown">
+              <span>Electric</span>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <a href="#" class="nav-item has-dropdown">
+              <span>Owners</span>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <a href="#" class="nav-item has-dropdown">
+              <span>About Us</span>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Right Section: Dealer Locator + Icons + Mobile Toggle -->
+        <div class="nav-right">
+          <a href="#" class="dealer-link">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+            <span>Choose your local BMW Center</span>
+          </a>
+
+          <a href="#" class="icon-btn" aria-label="My BMW Account">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+            </svg>
+          </a>
+
+          <button type="button" class="icon-btn" aria-label="Search">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+          </button>
+
+          <!-- Pure CSS Mobile Menu Toggle (No JS required) -->
+          <input type="checkbox" id="mobile-menu-toggle" class="menu-checkbox" />
+          <label for="mobile-menu-toggle" class="hamburger-btn" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <!-- Mobile Drawer -->
+          <div class="mobile-drawer">
+            <a href="#" class="mobile-dealer">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+                <circle cx="12" cy="11" r="2.2"></circle>
+              </svg>
+              <span>Choose your local BMW Center</span>
+            </a>
+            <nav class="mobile-nav-links">
+              <a href="#">Models <span>&#8250;</span></a>
+              <a href="#">Build Your Own</a>
+              <a href="#">Shopping <span>&#8250;</span></a>
+              <a href="#">Electric <span>&#8250;</span></a>
+              <a href="#">Owners <span>&#8250;</span></a>
+              <a href="#">About Us <span>&#8250;</span></a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Main Content -->
+    <main class="hero-content">
+      <div class="hero-text-box">
+        <h1 class="hero-title">
+          THE ROAD HOME SALES<br />
+          EVENT ENDS SOON.
+        </h1>
+        <p class="hero-subtitle">
+          Hurry in to enjoy 0.9% APR financing on select models through January 4th.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#" class="btn btn-primary">Offer details</a>
+          <a href="#" class="btn btn-secondary">Build yours</a>
+        </div>
+      </div>
+
+      <!-- Right-Side Campaign Badge (Visible if not already baked into your hero image) -->
+      <!-- <div class="campaign-badge" aria-hidden="true">
+        <span class="badge-top">THE BMW</span>
+        <span class="badge-main">ROAD HOME</span>
+        <span class="badge-bottom">SALES EVENT</span>
+      </div> -->
+    </main>
+
+    <!-- Bottom Disclaimer & Floating Chat Button -->
+    <p class="hero-disclaimer">Some images may be computer generated</p>
+
+    <button type="button" class="chat-widget-btn" aria-label="Open BMW Assistant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        <path d="M12 7l.8 1.8L14.6 9.6l-1.8.8L12 12.2l-.8-1.8-1.8-.8 1.8-.8L12 7z" fill="currentColor"></path>
+      </svg>
+    </button>
+  </section>
+</body>
+</html>

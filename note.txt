@@ -1,0 +1,28 @@
+Font in CSS
+
+Fonts in CSS are used to control how text looks on a webpage.
+
+With CSS fonts, you can change:
+
+the type of text,
+the size,
+thickness,
+style,
+spacing,
+and appearance of text.
+-----------------
+Why Fonts Matter
+
+Fonts help to:
+
+improve readability,
+make websites attractive,
+create branding,
+give a professional design.
+
+Example:
+
+A banking website uses clean professional fonts.
+A cartoon website may use playful fonts.
+
+-----------
